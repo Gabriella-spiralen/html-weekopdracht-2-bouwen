@@ -47,8 +47,8 @@ nav a:hover{
   background-image: url("Film.jpg");
   background-size: cover;
   background-position: center;
-  top: 100px;
-  height: 500vh;
+  top: 500px;
+  height: 100vh;
   position: fixed;
 }
 .banner-area:after{
