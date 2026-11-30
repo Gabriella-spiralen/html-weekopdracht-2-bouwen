@@ -1771,4 +1771,22 @@ lager opaciteit
 De achtergrond kleur van de plaatje wordt lichter.
 
 </details>
+
+<details>
+<summary>30-11-2026 12:42:52 (UTC+01:00) | Run | Gabriella-spiralen | 1 gewijzigde bestanden (+1/−1)</summary>
+
+- **Uitgevoerd door:** Gabriella-spiralen
+- **Branch:** main
+- **Websitebestanden na deze actie:** 4
+- **Vorige opgeslagen versie:** [45b07a51637f6305a96209aaebc811781850be92](https://github.com/Gabriella-spiralen/html-weekopdracht-2-bouwen/commit/45b07a51637f6305a96209aaebc811781850be92)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| style.css | Aangepast | 1 | 1 |
+
+**Verwachting voor Run**
+
+tekst in plaatje wordt groter.
+
+</details>
 <!-- arhc-weblab:log:end -->
