@@ -18,7 +18,7 @@ header{
 }
 .logo{ 
   width: 30%;
-  float: left;
+  float: center;
   text-align: left;
   line-height: 100px;
 }
@@ -27,5 +27,5 @@ header{
   font-size: 30px;
   font-family: Trattatello, fantasy;
   color: #fff;
-  letter-spacing: 4px;
+  letter-spacing: 2px;
 }
