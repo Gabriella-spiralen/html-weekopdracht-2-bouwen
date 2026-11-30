@@ -13,7 +13,7 @@ body {
 header{
   width: 100%;
   height: 100px;
-  background: #5F1EE8;
+  background: #391094;
   position: fixed;
 }
 .logo{ 
@@ -27,4 +27,27 @@ header{
   font-size: 30px;
   color: #fff;
   letter-spacing: 2px;
+}
+nav { 
+  float: right;
+  line-height: 100px;
+}
+nav a{
+  font-size: 20px;
+  color: #fff;
+  padding: 39px 10px;
+  margin: 0 1px;
+  font-weight: 500;
+}
+nav a:hover{
+  background: #fff;
+  color: #090217;
+}
+.banner-area{ 
+  background-image: url("Film.jpg");
+  background-size: cover;
+  background-position: center center;
+  top: 100px;
+  height: 100vh;
+  position: fixed;
 }

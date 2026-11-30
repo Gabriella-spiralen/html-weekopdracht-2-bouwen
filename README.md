@@ -1481,4 +1481,22 @@ De balk wordt wit
 de logo tekst wordt blauw.
 
 </details>
+
+<details>
+<summary>30-11-2026 12:19:45 (UTC+01:00) | Run | Gabriella-spiralen | 1 gewijzigde bestanden (+24/−1)</summary>
+
+- **Uitgevoerd door:** Gabriella-spiralen
+- **Branch:** main
+- **Websitebestanden na deze actie:** 4
+- **Vorige opgeslagen versie:** [277daf2ba75ffdaa37b3ed6ed36db50a962ab46e](https://github.com/Gabriella-spiralen/html-weekopdracht-2-bouwen/commit/277daf2ba75ffdaa37b3ed6ed36db50a962ab46e)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| style.css | Aangepast | 24 | 1 |
+
+**Verwachting voor Run**
+
+De plaatje komt bovenaan.
+
+</details>
 <!-- arhc-weblab:log:end -->
