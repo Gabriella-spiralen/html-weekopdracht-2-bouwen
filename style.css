@@ -11,7 +11,20 @@ body {
 
 }
 header{
-  width: 100%
+  width: 100%;
   height: 100px;
-
+  background: #5F1EE8;
+  position: fixed;
+}
+.logo{ 
+  width: 30%;
+  float: left;
+  text-align: left;
+  line-height: 100px;
+}
+.logo{
+  text-decoration: none;
+  font-size: 30px;
+  font-family: Trattatello, fantasy; 
+  letter-spacing: 4px;
 }
