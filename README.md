@@ -1753,4 +1753,22 @@ hoger opaciteit?
 lager opaciteit
 
 </details>
+
+<details>
+<summary>30-11-2026 12:42:16 (UTC+01:00) | Run | Gabriella-spiralen | 1 gewijzigde bestanden (+2/−2)</summary>
+
+- **Uitgevoerd door:** Gabriella-spiralen
+- **Branch:** main
+- **Websitebestanden na deze actie:** 4
+- **Vorige opgeslagen versie:** [4c17397a8d28e8384d4fe4b5c28b5b62c513f78f](https://github.com/Gabriella-spiralen/html-weekopdracht-2-bouwen/commit/4c17397a8d28e8384d4fe4b5c28b5b62c513f78f)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| style.css | Aangepast | 2 | 2 |
+
+**Verwachting voor Run**
+
+De achtergrond kleur van de plaatje wordt lichter.
+
+</details>
 <!-- arhc-weblab:log:end -->
