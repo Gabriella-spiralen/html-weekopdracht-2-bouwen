@@ -1589,4 +1589,23 @@ Komt nu bovenin te zitten.
 Dephoto wordt groter.
 
 </details>
+
+<details>
+<summary>30-11-2026 12:31:31 (UTC+01:00) | Run | Gabriella-spiralen | 2 gewijzigde bestanden (+5/−4)</summary>
+
+- **Uitgevoerd door:** Gabriella-spiralen
+- **Branch:** main
+- **Websitebestanden na deze actie:** 4
+- **Vorige opgeslagen versie:** [da9d22b89ef7e2d03bc11bdd7513bbd3483a05e9](https://github.com/Gabriella-spiralen/html-weekopdracht-2-bouwen/commit/da9d22b89ef7e2d03bc11bdd7513bbd3483a05e9)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 1 | 1 |
+| style.css | Aangepast | 4 | 3 |
+
+**Verwachting voor Run**
+
+Logo future of film wit? text op plaatje verandert.
+
+</details>
 <!-- arhc-weblab:log:end -->
