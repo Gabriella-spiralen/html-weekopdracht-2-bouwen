@@ -1717,4 +1717,22 @@ Plaatje wordt langer?
 Normaal
 
 </details>
+
+<details>
+<summary>30-11-2026 12:41:22 (UTC+01:00) | Run | Gabriella-spiralen | 1 gewijzigde bestanden (+2/−2)</summary>
+
+- **Uitgevoerd door:** Gabriella-spiralen
+- **Branch:** main
+- **Websitebestanden na deze actie:** 4
+- **Vorige opgeslagen versie:** [51faa31e2ff4465ac8b6af2af3fe5a18f41f01de](https://github.com/Gabriella-spiralen/html-weekopdracht-2-bouwen/commit/51faa31e2ff4465ac8b6af2af3fe5a18f41f01de)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| style.css | Aangepast | 2 | 2 |
+
+**Verwachting voor Run**
+
+hoger opaciteit?
+
+</details>
 <!-- arhc-weblab:log:end -->
