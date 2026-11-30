@@ -12,7 +12,7 @@
   background-repeat: no-repeat;
   background-clip: border-box;
   height: 300px;}
-  .image-wrapper img { 
+  .image-wrapper img { background image: url("Film.jpg");
   overflow: hidden;
   width: 500px;
   height: 500px;
