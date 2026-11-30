@@ -65,7 +65,7 @@ nav a:hover{
 }
 .banner-area h2{ 
   padding-top: 8%;
-  font-size: 90px;
+  font-size: 80px;
   color: #fff;
 }
 .content-area{ 
@@ -74,4 +74,15 @@ nav a:hover{
   position: relative;
   background: #fff;
   top: 600px;
+}
+.content-area:h2{ 
+font-size: 40px;
+margin: 0;
+padding-top: 30px;
+letter-spacing: 4px;
+}
+.content area p{
+  padding: 2% 0;
+  line-height: 35px;
+  text-align: justify;
 }
