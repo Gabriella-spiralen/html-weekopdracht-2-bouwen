@@ -47,8 +47,8 @@ nav a:hover{
   background-size: cover;
   background-position: center;
   top: 100px;
-  width: 190vh;
-  height: 100vh;
+  width: 150vh;
+  height: 50vh;
   position: fixed;
 }
 .banner-area:after{
