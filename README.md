@@ -1517,4 +1517,22 @@ De plaatje komt bovenaan.
 padding weg.
 
 </details>
+
+<details>
+<summary>30-11-2026 12:26:23 (UTC+01:00) | Run | Gabriella-spiralen | 1 gewijzigde bestanden (+12/−0)</summary>
+
+- **Uitgevoerd door:** Gabriella-spiralen
+- **Branch:** main
+- **Websitebestanden na deze actie:** 4
+- **Vorige opgeslagen versie:** [c918140004a8a17a4321be41900117bd81038fd1](https://github.com/Gabriella-spiralen/html-weekopdracht-2-bouwen/commit/c918140004a8a17a4321be41900117bd81038fd1)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| style.css | Aangepast | 12 | 0 |
+
+**Verwachting voor Run**
+
+Nu opaciteit verlaagd.
+
+</details>
 <!-- arhc-weblab:log:end -->
