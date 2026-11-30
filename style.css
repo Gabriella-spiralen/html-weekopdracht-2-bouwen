@@ -63,3 +63,15 @@ nav a:hover{
   opacity: .7;
   z-index: -1;
 }
+.banner-area h2{ 
+  padding-top: 8%;
+  font-size: 80px;
+  color: #fff;
+}
+.content-area{ 
+  width: 100%;
+  height: 800px;
+  position: relative;
+  background: #fff;
+  top: 600px;
+}
