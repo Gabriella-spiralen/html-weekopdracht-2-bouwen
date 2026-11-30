@@ -63,7 +63,7 @@ nav a:hover{
   opacity: .3;
   z-index: -1;
 }
-.banner-area:h1{ 
+.banner-area h1{ 
   padding-top: 8%;
   font-size: 80px;
   color: #fff;
