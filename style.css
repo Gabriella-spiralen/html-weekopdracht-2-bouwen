@@ -25,6 +25,7 @@ header{
 .logo{
   text-decoration: none;
   font-size: 30px;
-  font-family: Trattatello, fantasy; 
+  font-family: Trattatello, fantasy;
+  color: #fff;
   letter-spacing: 4px;
 }
