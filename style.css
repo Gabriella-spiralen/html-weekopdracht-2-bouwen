@@ -12,12 +12,13 @@
   background-repeat: no-repeat;
   background-clip: border-box;
   height: 300px;}
-  .image-wrapper img {background image: url("Film.jpg");
-  overflow: hidden;
+  .background-image-wrapper {
   width: 500px;
   height: 500px;
   margin: -600px 0 0 -500px; 
   object-fit: cover;
-  object-position: 50% 90% }
+  object-position: 50% 90% 
+  background-image: url("Film.jpg");
+  background-repeat: no-repeat;}
 </body>
 </html>
