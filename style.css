@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+</html><!DOCTYPE html>
 <html lang="nl">
 <head>
     <meta charset="UTF-8">
@@ -12,5 +12,12 @@
   background-repeat: no-repeat;
   background-clip: border-box;
   height: 300px;}
+  .image-wrapper img { 
+  overflow: hidden;
+  width: 500px;
+  height: 500px;
+  margin: -600px 0 0 -500px 
+  object-fit: cover;
+   object-position: 50% 90% }
 </body>
 </html>
