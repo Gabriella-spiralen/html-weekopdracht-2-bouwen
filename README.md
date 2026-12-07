@@ -2689,4 +2689,26 @@ Programma pagina opgesteld. - testen en fixen
 Navigatie linkjes aanpassen.
 
 </details>
+
+<details>
+<summary>07-12-2026 11:49:58 (UTC+01:00) | Run | Gabriella-spiralen | 5 gewijzigde bestanden (+43/−8)</summary>
+
+- **Uitgevoerd door:** Gabriella-spiralen
+- **Branch:** main
+- **Websitebestanden na deze actie:** 8
+- **Vorige opgeslagen versie:** [542bb80fd2e85164ee1c864bf78f3a3cb11593a5](https://github.com/Gabriella-spiralen/html-weekopdracht-2-bouwen/commit/542bb80fd2e85164ee1c864bf78f3a3cb11593a5)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| AwardsenJurys.html | Aangepast | 2 | 2 |
+| Contact.html | Aangepast | 3 | 3 |
+| index.html | Aangepast | 1 | 1 |
+| OverdezeWebsite.html | Nieuw | 35 | 0 |
+| Programma.html | Aangepast | 2 | 2 |
+
+**Verwachting voor Run**
+
+Over deze Website opgesteld.
+
+</details>
 <!-- arhc-weblab:log:end -->
