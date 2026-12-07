@@ -2711,4 +2711,22 @@ Navigatie linkjes aanpassen.
 Over deze Website opgesteld.
 
 </details>
+
+<details>
+<summary>07-12-2026 11:50:23 (UTC+01:00) | Run | Gabriella-spiralen | 1 gewijzigde bestanden (+1/−1)</summary>
+
+- **Uitgevoerd door:** Gabriella-spiralen
+- **Branch:** main
+- **Websitebestanden na deze actie:** 8
+- **Vorige opgeslagen versie:** [ddb375e304b9ebfdea5bd47df7e0454235ec8212](https://github.com/Gabriella-spiralen/html-weekopdracht-2-bouwen/commit/ddb375e304b9ebfdea5bd47df7e0454235ec8212)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| OverdezeWebsite.html | Aangepast | 1 | 1 |
+
+**Verwachting voor Run**
+
+Over deze website header aanpassen.
+
+</details>
 <!-- arhc-weblab:log:end -->
