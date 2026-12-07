@@ -2668,4 +2668,25 @@ Programma pagina opgesteld.
 Programma pagina opgesteld. - testen en fixen
 
 </details>
+
+<details>
+<summary>07-12-2026 11:43:40 (UTC+01:00) | Run | Gabriella-spiralen | 4 gewijzigde bestanden (+4/−4)</summary>
+
+- **Uitgevoerd door:** Gabriella-spiralen
+- **Branch:** main
+- **Websitebestanden na deze actie:** 7
+- **Vorige opgeslagen versie:** [b6b11e52a304331cd8311293f00205ef4caf8741](https://github.com/Gabriella-spiralen/html-weekopdracht-2-bouwen/commit/b6b11e52a304331cd8311293f00205ef4caf8741)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| AwardsenJurys.html | Aangepast | 1 | 1 |
+| Contact.html | Aangepast | 1 | 1 |
+| index.html | Aangepast | 1 | 1 |
+| Programma.html | Aangepast | 1 | 1 |
+
+**Verwachting voor Run**
+
+Navigatie linkjes aanpassen.
+
+</details>
 <!-- arhc-weblab:log:end -->
