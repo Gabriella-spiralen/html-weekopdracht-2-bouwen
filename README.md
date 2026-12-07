@@ -2729,4 +2729,22 @@ Over deze Website opgesteld.
 Over deze website header aanpassen.
 
 </details>
+
+<details>
+<summary>07-12-2026 11:52:25 (UTC+01:00) | Run | Gabriella-spiralen | 1 gewijzigde bestanden (+5/−1)</summary>
+
+- **Uitgevoerd door:** Gabriella-spiralen
+- **Branch:** main
+- **Websitebestanden na deze actie:** 8
+- **Vorige opgeslagen versie:** [305b53ac890f481389450cdcf732b82658980c24](https://github.com/Gabriella-spiralen/html-weekopdracht-2-bouwen/commit/305b53ac890f481389450cdcf732b82658980c24)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| style.css | Aangepast | 5 | 1 |
+
+**Verwachting voor Run**
+
+Navigatie balk. - testen en fixen
+
+</details>
 <!-- arhc-weblab:log:end -->
