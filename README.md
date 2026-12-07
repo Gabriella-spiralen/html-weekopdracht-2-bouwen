@@ -2627,4 +2627,23 @@ Contact pagina krijgt een content-area
 Contact pagina krijgt een content-area - testen en fixen
 
 </details>
+
+<details>
+<summary>07-12-2026 11:26:23 (UTC+01:00) | Run | Gabriella-spiralen | 2 gewijzigde bestanden (+27/−2)</summary>
+
+- **Uitgevoerd door:** Gabriella-spiralen
+- **Branch:** main
+- **Websitebestanden na deze actie:** 6
+- **Vorige opgeslagen versie:** [7caa190261e01f6837e21578c295b16dadb517c9](https://github.com/Gabriella-spiralen/html-weekopdracht-2-bouwen/commit/7caa190261e01f6837e21578c295b16dadb517c9)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| Contact.html | Aangepast | 1 | 1 |
+| Programma.html | Aangepast | 26 | 1 |
+
+**Verwachting voor Run**
+
+Programma pagina opgesteld.
+
+</details>
 <!-- arhc-weblab:log:end -->
