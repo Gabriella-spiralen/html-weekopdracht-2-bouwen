@@ -2553,4 +2553,22 @@ Geen websitebestanden gewijzigd.
 Geen websitebestanden gewijzigd.
 
 </details>
+
+<details>
+<summary>07-12-2026 08:17:30 (UTC+01:00) | Run | Gabriella-spiralen | 1 gewijzigde bestanden (+6/−4)</summary>
+
+- **Uitgevoerd door:** Gabriella-spiralen
+- **Branch:** main
+- **Websitebestanden na deze actie:** 6
+- **Vorige opgeslagen versie:** [2f68c83fd55d1ed7574dd95eaaf937dc7858268a](https://github.com/Gabriella-spiralen/html-weekopdracht-2-bouwen/commit/2f68c83fd55d1ed7574dd95eaaf937dc7858268a)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 6 | 4 |
+
+**Verwachting voor Run**
+
+Lijst invoegen voor de navigatie balk linkjes.
+
+</details>
 <!-- arhc-weblab:log:end -->
